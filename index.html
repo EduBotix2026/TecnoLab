@@ -3,128 +3,131 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- EDITAR: Título de pestaña y nombre de la revista -->
-  <title>Revista TecnoLab · Edición Digital</title>
-  <!-- QUITAR SI QUIERES: Fuentes externas; si las borras, ajusta la fuente base en styles.css -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <title>Revistas TecnoLab · Edición Digital</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#inicio">
-        <!-- EDITAR: Sigla, nombre y ciudad/sede -->
-        <span class="brand-badge">TL</span>
-        <div>
-          <span class="brand-title">Grupo Cientifico Educativo RoboTronixz</span>
-          <span class="brand-sub">La Paz · Bolivia</span>
-        </div>
-      </a>
-      <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#ediciones">Principal</a>
-        <!-- QUITAR SI NO USAS: Enlace a temáticas si eliminas esa sección -->
-        <a href="#secciones">Categorias</a>
-        <!-- EDITAR O QUITAR: Enlace a auspicios/contacto -->
-        <a href="#auspicios">Contactanos</a>
-      </nav>
-    </div>
+  <!-- BARRA SUPERIOR (estilo Tinkercad en 60% negro + 10% rojo) -->
+  <header class="topbar">
+    <a class="brand" href="#inicio">
+      <img src="TenoLabLogo.png" alt="Logo Revistas TecnoLab" class="brand-logo" />
+      <span class="brand-text">Revistas <strong>TecnoLab</strong></span>
+    </a>
+
+    <nav class="topnav" aria-label="Navegación superior">
+      <a href="#ediciones">Ediciones</a>
+      <a href="#categorias">Categorías</a>
+      <a href="#auspicios">Auspicios</a>
+    </nav>
   </header>
 
-  <main id="inicio">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <!-- EDITAR: Etiqueta, titular y resumen de la revista -->
-          <p class="eyebrow">Publicación tecnológica independiente</p>
-          <h1>Compartimos Información, Difundimos Conocimiento!!!</h1>
-          <p class="lead">
-            Ediciones gratuitas con esquemas, proyectos y notas técnicas.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#ediciones">Ver ediciones</a>
-            <!-- QUITAR SI NO NECESITAS: Botón secundario -->
-            <a class="btn btn-ghost" href="#auspicios">Auspicios</a>
-          </div>
-        </div>
-        <!-- QUITAR SI NO QUIERES: Tarjeta decorativa de portada; no guarda datos técnicos -->
-        <aside class="hero-card" aria-label="Vista previa de portada">
-          <div class="cover-mock">
-            <span class="cover-tag">EDICIÓN DESTACADA</span>
-            <h2>Sistemas Embebidos &amp; PCB</h2>
-            <p>Guías prácticas y notas de laboratorio.</p>
-            <div class="cover-footer">
-              <span>Acceso libre</span>
-              <span>Archivo técnico</span>
-            </div>
-          </div>
-        </aside>
+  <!-- CONTENEDOR PRINCIPAL: Menú lateral + Contenido -->
+  <div class="layout">
+    <!-- MENÚ LATERAL IZQUIERDO (CATEGORÍAS EDITABLES) -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <img src="TenoLabLogo.png" alt="EduBotix TecnoLab" class="sidebar-logo" />
+        <p class="sidebar-title">RoboTronixz</p>
+        <p class="sidebar-sub">La Paz · Bolivia</p>
       </div>
-    </section>
 
-    <section id="ediciones" class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2>Ediciones</h2>
-          <!-- EDITAR: Cambia href="#" por la ruta real de tu PDF o carpeta de edición -->
-        </div>
-        <div class="grid-ediciones">
-          <!-- EDITAR: Duplica o borra <article class="card"> según tus números reales -->
-          <article class="card">
-            <div class="card-thumb thumb-cyan">Vol. 01</div>
-            <div class="card-body">
-              <span class="pill">Ed. 01 · Ene 2025</span>
-              <h3>TecnoLab · Edición 01</h3>
-              <p>Electrónica, mediciones y montajes. <!-- EDITAR: enlace a PDF/visor --></p>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-thumb thumb-indigo">Vol. 02</div>
-            <div class="card-body">
-              <span class="pill">Ed. 02 · Mar 2025</span>
-              <h3>TecnoLab · Edición 02</h3>
-              <p>Control e instrumentación. <!-- EDITAR: enlace a PDF/visor --></p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
+      <!-- EDITAR: Cambia el ícono (emoji), el texto o duplica un <a> para añadir categorías -->
+      <nav class="side-nav" id="categorias" aria-label="Categorías de la revista">
+        <a href="#inicio" class="side-link active">
+          <span class="icon">🏠</span> Inicio
+        </a>
+        <a href="#ediciones" class="side-link">
+          <span class="icon">📖</span> Ediciones
+        </a>
+        <a href="#ediciones" class="side-link">
+          <span class="icon">⚡</span> Circuitos y PCB
+        </a>
+        <a href="#ediciones" class="side-link">
+          <span class="icon">🔌</span> Microcontroladores
+        </a>
+        <a href="#ediciones" class="side-link">
+          <span class="icon">📡</span> Redes y Sistemas
+        </a>
+        <a href="#auspicios" class="side-link">
+          <span class="icon">🤝</span> Aliados y Auspicios
+        </a>
+      </nav>
+    </aside>
 
-    <!-- QUITAR SI NO TE SIRVE: Bloque decorativo; solo útil si clasificas tus números -->
-    <section id="secciones" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <h2>Líneas editoriales</h2>
+    <!-- ÁREA DE CONTENIDO -->
+    <main class="content" id="inicio">
+      <!-- BANNER PRINCIPAL (estilo tarjeta destacada de Tinkercad) -->
+      <section class="hero-banner">
+        <div class="hero-media">
+          <img src="TenoLabLogo.png" alt="Revista TecnoLab" class="hero-logo-preview" />
         </div>
-        <div class="topics">
-          <div class="topic"><strong>Circuitos y PCB</strong><span>Esquemáticos y potencia.</span></div>
-          <div class="topic"><strong>Microcontroladores</strong><span>Firmware y sensores.</span></div>
-          <div class="topic"><strong>Redes y Sistemas</strong><span>Infraestructura y control.</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EDITAR: Espacio para aliados/auspiciadores (ej. flyer de EC Robotics con enlace externo) -->
-    <section id="auspicios" class="section">
-      <div class="container about-box">
-        <div>
-          <h2>Aliados y auspicios</h2>
+        <div class="hero-body">
+          <h1>Edición destacada · TecnoLab</h1>
           <p>
-            Lectura gratuita. Acuerdos de auspicio gestionados de forma directa.
-            <!-- EDITAR: Inserta aquí <img> del flyer y enlace oficial del aliado -->
+            Publicación técnica gratuita con proyectos de electrónica, esquemas y notas de laboratorio.
           </p>
+          <!-- EDITAR: Cambia href="#" por el enlace a tu PDF o edición más reciente -->
+          <a href="#ediciones" class="btn-outline">Ver ediciones</a>
         </div>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <!-- EDITAR: Nombre y correo o enlace de contacto para auspicios -->
-      <span>Revistas TecnoLab</span>
-      <span>Contacto directo para auspicios</span>
-    </div>
-  </footer>
+      <!-- FILA DE NOVEDADES / EDICIONES (estilo cuadrícula de tarjetas de Tinkercad) -->
+      <section class="section-block" id="ediciones">
+        <div class="section-header">
+          <h2><span class="icon">💡</span> Novedades y Ediciones</h2>
+          <a href="#ediciones" class="pill-btn">Ver todo</a>
+        </div>
+
+        <div class="card-grid">
+          <!-- EDITAR: Duplica un <article class="card"> por cada nueva revista -->
+          <article class="card">
+            <div class="card-thumb">VOL. 01</div>
+            <div class="card-body">
+              <h3>TecnoLab · Edición 01</h3>
+              <p>Fundamentos de electrónica, mediciones y montajes.</p>
+              <a href="#" class="card-link">Abrir edición &gt;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">VOL. 02</div>
+            <div class="card-body">
+              <h3>TecnoLab · Edición 02</h3>
+              <p>Control, instrumentación y flujo de laboratorio.</p>
+              <a href="#" class="card-link">Abrir edición &gt;</a>
+            </div>
+          </article>
+
+          <!-- EDITAR: Espacio para tu próximo número -->
+          <article class="card">
+            <div class="card-thumb thumb-accent">PRÓXIMA</div>
+            <div class="card-body">
+              <h3>TecnoLab · Edición 03</h3>
+              <p>En preparación para la siguiente entrega editorial.</p>
+              <a href="#auspicios" class="card-link">Auspiciar número &gt;</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- BLOQUE DE ALIADOS / AUSPICIOS (ej. Flyer de EC Robotics) -->
+      <section class="section-block" id="auspicios">
+        <div class="section-header">
+          <h2><span class="icon">🤝</span> Aliados y Auspicios</h2>
+        </div>
+        <div class="sponsor-box">
+          <div>
+            <h3>¿Quieres auspiciar la revista?</h3>
+            <p>
+              La lectura es 100% gratuita. Los auspicios (como flyers de tiendas y aliados técnicos)
+              se coordinan de forma directa.
+            </p>
+          </div>
+          <!-- EDITAR: Cambia tu correo o WhatsApp real aquí -->
+          <a href="mailto:contacto@tecnolab.bo" class="btn-primary">Contactar</a>
+        </div>
+      </section>
+    </main>
+  </div>
 </body>
 </html>
