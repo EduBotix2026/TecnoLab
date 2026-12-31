@@ -3,18 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- EDITAR: Título de la pestaña -->
-  <title>Revista TecnoLab</title>
+  <title>Revistas TecnoLab</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- CABEZAL -->
   <header class="topbar">
     <a class="brand" href="#inicio">
       <img src="TenoLabLogo.png" alt="Logo Revistas TecnoLab" class="brand-logo" />
       <span class="brand-text">Revistas <strong>TecnoLab</strong></span>
     </a>
+
+    <nav class="topnav" aria-label="Navegación superior">
+      <!-- Agrega enlaces aquí cuando tengas secciones listas -->
+    </nav>
   </header>
 
+  <!-- COLUMNAS: Lateral + Principal -->
   <div class="layout">
     <aside class="sidebar">
       <div class="sidebar-brand">
@@ -23,119 +28,20 @@
         <p class="sidebar-sub">La Paz · Bolivia</p>
       </div>
 
-      <!-- EDITAR: Categorías de la revista; cambia href="#articulos" por páginas dedicadas si creas vistas por sección -->
       <nav class="side-nav" id="categorias" aria-label="Categorías de la revista">
         <a href="#inicio" class="side-link active">Inicio</a>
-        <a href="#articulos" class="side-link">Cursos METS</a>
-        <a href="#articulos" class="side-link">Radar Tecnológico</a>
-        <a href="#articulos" class="side-link">Critérium Científico</a>
-        <a href="#articulos" class="side-link">Desafio TecnoLab</a>
-        <a href="#articulos" class="side-link">TecnoLab Recomienda</a>
-        <a href="#articulos" class="side-link">Voces</a>
+        <a href="#cursos-mets" class="side-link">Cursos METS</a>
+        <a href="#radar-tecnologico" class="side-link">Radar Tecnológico</a>
+        <a href="#criterium-cientifico" class="side-link">Critérium Científico</a>
+        <a href="#desafio-tecnolab" class="side-link">Desafio TecnoLab</a>
+        <a href="#tecnolab-recomienda" class="side-link">TecnoLab Recomienda</a>
+        <a href="#voces" class="side-link">Voces</a>
         <a href="#auspicios" class="side-link">Aliados y Auspicios</a>
       </nav>
     </aside>
 
     <main class="content" id="inicio">
-      <section class="hero-banner">
-        <div class="hero-media">
-          <img src="TenoLabLogo.png" alt="Revista TecnoLab" class="hero-logo-preview" />
-        </div>
-
-        <div class="hero-body">
-          <!-- EDITAR: Aviso de rotación de 2 semanas y canal de contacto directo -->
-          <p class="hero-notice">
-            Aviso editorial: lo publicado con más de 2 semanas puede retirarse de la web; si buscas una copia, solicítala por contacto directo.
-          </p>
-
-          <!-- EDITAR: Título y bajada de la edición o categoría activa -->
-          <h1>Edición destacada · TecnoLab</h1>
-          <p class="hero-lead">
-            Publicación técnica gratuita con proyectos de electrónica, esquemas y notas de laboratorio.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#articulos" class="btn-outline">Ver artículos</a>
-          </div>
-
-          <!-- EDITAR: Resumen de todo lo publicado en esta categoría/ciclo -->
-          <div class="hero-summary">
-            <strong>Resumen de lo publicado:</strong>
-            <span>
-              Guías de Cursos METS, notas de Radar Tecnológico, avances de Critérium Científico, retos de Desafio TecnoLab, lecturas en TecnoLab Recomienda y columnas de Voces.
-            </span>
-          </div>
-        </div>
-      </section>
-
-      <section class="section-block" id="articulos">
-        <div class="section-header">
-          <h2>Artículos y publicaciones activas</h2>
-          <span class="pill-note">Rotación cada 2 semanas</span>
-        </div>
-
-        <div class="card-grid">
-          <!-- EDITAR: Crea el archivo articulos/cursos-mets-01.html en GitHub y ajusta categoría/fecha -->
-          <article class="card">
-            <div class="card-thumb">CURSOS METS</div>
-            <div class="card-body">
-              <span class="card-meta">Cursos METS · Activo</span>
-              <h3>Introducción a montajes y medición</h3>
-              <p>Notas base de laboratorio y práctica guiada.</p>
-              <a href="articulos/cursos-mets-01.html" class="card-link">Leer artículo &gt;</a>
-            </div>
-          </article>
-
-          <!-- EDITAR: Crea articulos/radar-tecnologico-01.html -->
-          <article class="card">
-            <div class="card-thumb">RADAR TECH</div>
-            <div class="card-body">
-              <span class="card-meta">Radar Tecnológico · Activo</span>
-              <h3>Sensores y control en campo</h3>
-              <p>Panorama rápido de hardware y aplicaciones.</p>
-              <a href="articulos/radar-tecnologico-01.html" class="card-link">Leer artículo &gt;</a>
-            </div>
-          </article>
-
-          <!-- EDITAR: Crea articulos/criterium-cientifico-01.html -->
-          <article class="card">
-            <div class="card-thumb thumb-accent">CRITÉRIUM</div>
-            <div class="card-body">
-              <span class="card-meta">Critérium Científico · Activo</span>
-              <h3>Análisis de señales y modelos</h3>
-              <p>Revisión técnica con enfoque verificable.</p>
-              <a href="articulos/criterium-cientifico-01.html" class="card-link">Leer artículo &gt;</a>
-            </div>
-          </article>
-
-          <!-- EDITAR: Duplica este bloque para Desafio TecnoLab, TecnoLab Recomienda o Voces -->
-          <article class="card">
-            <div class="card-thumb">VOCES</div>
-            <div class="card-body">
-              <span class="card-meta">Voces · Activo</span>
-              <h3>Formarse en electrónica hoy</h3>
-              <p>Columna de opinión y experiencia aplicada.</p>
-              <a href="articulos/voces-01.html" class="card-link">Leer artículo &gt;</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section-block" id="auspicios">
-        <div class="section-header">
-          <h2>Aliados y Auspicios</h2>
-        </div>
-        <div class="sponsor-box">
-          <div>
-            <h3>Copias archivadas y auspicios directos</h3>
-            <p>
-              Acceso libre para lectores. Acuerdos de auspicio (como EC Robotics) y solicitudes de ediciones retiradas se gestionan por contacto directo.
-            </p>
-          </div>
-          <!-- EDITAR: Cambia por tu correo o enlace directo de contacto -->
-          <a href="mailto:contacto@tecnolab.bo" class="btn-primary">Contacto directo</a>
-        </div>
-      </section>
+      <!-- Columna principal vacía: pega aquí tus secciones conforme las vayas construyendo -->
     </main>
   </div>
 </body>
