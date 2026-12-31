@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDITAR: Título de la pestaña -->
   <title>Revistas TecnoLab · Edición Digital</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- BARRA SUPERIOR (estilo Tinkercad en 60% negro + 10% rojo) -->
   <header class="topbar">
     <a class="brand" href="#inicio">
       <img src="TenoLabLogo.png" alt="Logo Revistas TecnoLab" class="brand-logo" />
@@ -15,15 +15,13 @@
     </a>
 
     <nav class="topnav" aria-label="Navegación superior">
-      <a href="#ediciones">Ediciones</a>
+      <a href="#articulos">Artículos</a>
       <a href="#categorias">Categorías</a>
       <a href="#auspicios">Auspicios</a>
     </nav>
   </header>
 
-  <!-- CONTENEDOR PRINCIPAL: Menú lateral + Contenido -->
   <div class="layout">
-    <!-- MENÚ LATERAL IZQUIERDO (CATEGORÍAS EDITABLES) -->
     <aside class="sidebar">
       <div class="sidebar-brand">
         <img src="TenoLabLogo.png" alt="EduBotix TecnoLab" class="sidebar-logo" />
@@ -31,100 +29,117 @@
         <p class="sidebar-sub">La Paz · Bolivia</p>
       </div>
 
-      <!-- EDITAR: Cambia el ícono (emoji), el texto o duplica un <a> para añadir categorías -->
+      <!-- EDITAR: Categorías de la revista; cambia href="#articulos" por páginas dedicadas si creas vistas por sección -->
       <nav class="side-nav" id="categorias" aria-label="Categorías de la revista">
-        <a href="#inicio" class="side-link active">
-          <span class="icon">🏠</span> Inicio
-        </a>
-        <a href="#ediciones" class="side-link">
-          <span class="icon">📖</span> Ediciones
-        </a>
-        <a href="#ediciones" class="side-link">
-          <span class="icon">⚡</span> Circuitos y PCB
-        </a>
-        <a href="#ediciones" class="side-link">
-          <span class="icon">🔌</span> Microcontroladores
-        </a>
-        <a href="#ediciones" class="side-link">
-          <span class="icon">📡</span> Redes y Sistemas
-        </a>
-        <a href="#auspicios" class="side-link">
-          <span class="icon">🤝</span> Aliados y Auspicios
-        </a>
+        <a href="#inicio" class="side-link active">Inicio</a>
+        <a href="#articulos" class="side-link">Cursos METS</a>
+        <a href="#articulos" class="side-link">Radar Tecnológico</a>
+        <a href="#articulos" class="side-link">Critérium Científico</a>
+        <a href="#articulos" class="side-link">Desafio TecnoLab</a>
+        <a href="#articulos" class="side-link">TecnoLab Recomienda</a>
+        <a href="#articulos" class="side-link">Voces</a>
+        <a href="#auspicios" class="side-link">Aliados y Auspicios</a>
       </nav>
     </aside>
 
-    <!-- ÁREA DE CONTENIDO -->
     <main class="content" id="inicio">
-      <!-- BANNER PRINCIPAL (estilo tarjeta destacada de Tinkercad) -->
       <section class="hero-banner">
         <div class="hero-media">
           <img src="TenoLabLogo.png" alt="Revista TecnoLab" class="hero-logo-preview" />
         </div>
+
         <div class="hero-body">
+          <!-- EDITAR: Aviso de rotación de 2 semanas y canal de contacto directo -->
+          <p class="hero-notice">
+            Aviso editorial: lo publicado con más de 2 semanas puede retirarse de la web; si buscas una copia, solicítala por contacto directo.
+          </p>
+
+          <!-- EDITAR: Título y bajada de la edición o categoría activa -->
           <h1>Edición destacada · TecnoLab</h1>
-          <p>
+          <p class="hero-lead">
             Publicación técnica gratuita con proyectos de electrónica, esquemas y notas de laboratorio.
           </p>
-          <!-- EDITAR: Cambia href="#" por el enlace a tu PDF o edición más reciente -->
-          <a href="#ediciones" class="btn-outline">Ver ediciones</a>
+
+          <div class="hero-actions">
+            <a href="#articulos" class="btn-outline">Ver artículos</a>
+          </div>
+
+          <!-- EDITAR: Resumen de todo lo publicado en esta categoría/ciclo -->
+          <div class="hero-summary">
+            <strong>Resumen de lo publicado:</strong>
+            <span>
+              Guías de Cursos METS, notas de Radar Tecnológico, avances de Critérium Científico, retos de Desafio TecnoLab, lecturas en TecnoLab Recomienda y columnas de Voces.
+            </span>
+          </div>
         </div>
       </section>
 
-      <!-- FILA DE NOVEDADES / EDICIONES (estilo cuadrícula de tarjetas de Tinkercad) -->
-      <section class="section-block" id="ediciones">
+      <section class="section-block" id="articulos">
         <div class="section-header">
-          <h2><span class="icon">💡</span> Novedades y Ediciones</h2>
-          <a href="#ediciones" class="pill-btn">Ver todo</a>
+          <h2>Artículos y publicaciones activas</h2>
+          <span class="pill-note">Rotación cada 2 semanas</span>
         </div>
 
         <div class="card-grid">
-          <!-- EDITAR: Duplica un <article class="card"> por cada nueva revista -->
+          <!-- EDITAR: Crea el archivo articulos/cursos-mets-01.html en GitHub y ajusta categoría/fecha -->
           <article class="card">
-            <div class="card-thumb">VOL. 01</div>
+            <div class="card-thumb">CURSOS METS</div>
             <div class="card-body">
-              <h3>TecnoLab · Edición 01</h3>
-              <p>Fundamentos de electrónica, mediciones y montajes.</p>
-              <a href="#" class="card-link">Abrir edición &gt;</a>
+              <span class="card-meta">Cursos METS · Activo</span>
+              <h3>Introducción a montajes y medición</h3>
+              <p>Notas base de laboratorio y práctica guiada.</p>
+              <a href="articulos/cursos-mets-01.html" class="card-link">Leer artículo &gt;</a>
             </div>
           </article>
 
+          <!-- EDITAR: Crea articulos/radar-tecnologico-01.html -->
           <article class="card">
-            <div class="card-thumb">VOL. 02</div>
+            <div class="card-thumb">RADAR TECH</div>
             <div class="card-body">
-              <h3>TecnoLab · Edición 02</h3>
-              <p>Control, instrumentación y flujo de laboratorio.</p>
-              <a href="#" class="card-link">Abrir edición &gt;</a>
+              <span class="card-meta">Radar Tecnológico · Activo</span>
+              <h3>Sensores y control en campo</h3>
+              <p>Panorama rápido de hardware y aplicaciones.</p>
+              <a href="articulos/radar-tecnologico-01.html" class="card-link">Leer artículo &gt;</a>
             </div>
           </article>
 
-          <!-- EDITAR: Espacio para tu próximo número -->
+          <!-- EDITAR: Crea articulos/criterium-cientifico-01.html -->
           <article class="card">
-            <div class="card-thumb thumb-accent">PRÓXIMA</div>
+            <div class="card-thumb thumb-accent">CRITÉRIUM</div>
             <div class="card-body">
-              <h3>TecnoLab · Edición 03</h3>
-              <p>En preparación para la siguiente entrega editorial.</p>
-              <a href="#auspicios" class="card-link">Auspiciar número &gt;</a>
+              <span class="card-meta">Critérium Científico · Activo</span>
+              <h3>Análisis de señales y modelos</h3>
+              <p>Revisión técnica con enfoque verificable.</p>
+              <a href="articulos/criterium-cientifico-01.html" class="card-link">Leer artículo &gt;</a>
+            </div>
+          </article>
+
+          <!-- EDITAR: Duplica este bloque para Desafio TecnoLab, TecnoLab Recomienda o Voces -->
+          <article class="card">
+            <div class="card-thumb">VOCES</div>
+            <div class="card-body">
+              <span class="card-meta">Voces · Activo</span>
+              <h3>Formarse en electrónica hoy</h3>
+              <p>Columna de opinión y experiencia aplicada.</p>
+              <a href="articulos/voces-01.html" class="card-link">Leer artículo &gt;</a>
             </div>
           </article>
         </div>
       </section>
 
-      <!-- BLOQUE DE ALIADOS / AUSPICIOS (ej. Flyer de EC Robotics) -->
       <section class="section-block" id="auspicios">
         <div class="section-header">
-          <h2><span class="icon">🤝</span> Aliados y Auspicios</h2>
+          <h2>Aliados y Auspicios</h2>
         </div>
         <div class="sponsor-box">
           <div>
-            <h3>¿Quieres auspiciar la revista?</h3>
+            <h3>Copias archivadas y auspicios directos</h3>
             <p>
-              La lectura es 100% gratuita. Los auspicios (como flyers de tiendas y aliados técnicos)
-              se coordinan de forma directa.
+              Acceso libre para lectores. Acuerdos de auspicio (como EC Robotics) y solicitudes de ediciones retiradas se gestionan por contacto directo.
             </p>
           </div>
-          <!-- EDITAR: Cambia tu correo o WhatsApp real aquí -->
-          <a href="mailto:contacto@tecnolab.bo" class="btn-primary">Contactar</a>
+          <!-- EDITAR: Cambia por tu correo o enlace directo de contacto -->
+          <a href="mailto:contacto@tecnolab.bo" class="btn-primary">Contacto directo</a>
         </div>
       </section>
     </main>
