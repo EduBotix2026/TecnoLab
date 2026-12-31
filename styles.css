@@ -1,9 +1,8 @@
-/* PALETA 60 / 30 / 10 */
 :root {
-  --bg-60: #0e0f12;        /* 60% Negro editorial (fondo, barra superior, sidebar) */
-  --bg-60-soft: #17191e;   /* Variante suave para contraste de paneles */
-  --surface-30: #f4f5f7;   /* 30% Blanco/gris claro (tarjetas de lectura y banner) */
-  --accent-10: #d62828;    /* 10% Rojo (botón activo, bordes y enlaces destacados) */
+  --bg-60: #0e0f12;
+  --bg-60-soft: #17191e;
+  --surface-30: #f4f5f7;
+  --accent-10: #d62828;
   --ink-light: #f4f5f7;
   --ink-dark: #14161a;
   --muted-light: #a3a8b3;
@@ -22,7 +21,6 @@ body {
   color: var(--ink-light);
 }
 
-/* BARRA SUPERIOR */
 .topbar {
   height: 60px;
   background: var(--bg-60-soft);
@@ -69,14 +67,12 @@ body {
   color: var(--accent-10);
 }
 
-/* LAYOUT ESTILO TINKERCAD */
 .layout {
   display: grid;
-  grid-template-columns: 230px 1fr;
+  grid-template-columns: 240px 1fr;
   min-height: calc(100vh - 60px);
 }
 
-/* MENÚ LATERAL */
 .sidebar {
   background: var(--bg-60-soft);
   border-right: 1px solid var(--border-dark);
@@ -120,12 +116,11 @@ body {
 .side-link {
   display: flex;
   align-items: center;
-  gap: 10px;
   padding: 10px 14px;
   border-radius: 999px;
   color: var(--ink-light);
   text-decoration: none;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   border: 1px solid transparent;
 }
 
@@ -139,19 +134,17 @@ body {
   font-weight: 600;
 }
 
-/* CONTENIDO PRINCIPAL */
 .content {
   padding: 28px;
-  max-width: 1120px;
+  max-width: 1160px;
 }
 
-/* BANNER DESTACADO (30% blanco) */
 .hero-banner {
   background: var(--surface-30);
   color: var(--ink-dark);
   border-radius: 14px;
   display: grid;
-  grid-template-columns: 260px 1fr;
+  grid-template-columns: 240px 1fr;
   overflow: hidden;
   margin-bottom: 32px;
 }
@@ -173,34 +166,62 @@ body {
 }
 
 .hero-body {
-  padding: 32px;
+  padding: 26px 30px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  gap: 12px;
+  gap: 10px;
+}
+
+/* Primera línea de aviso dentro del bloque destacado */
+.hero-notice {
+  margin: 0;
+  padding: 6px 12px;
+  border-left: 3px solid var(--accent-10);
+  background: rgba(20, 22, 26, 0.06);
+  color: var(--ink-dark);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.35;
 }
 
 .hero-body h1 {
-  margin: 0;
-  font-size: 1.6rem;
+  margin: 2px 0 0;
+  font-size: 1.55rem;
 }
 
-.hero-body p {
+.hero-lead {
   margin: 0;
   color: var(--muted-dark);
-  line-height: 1.5;
+  line-height: 1.45;
+}
+
+/* Resumen al pie del bloque blanco */
+.hero-summary {
+  width: 100%;
+  margin-top: 6px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(20, 22, 26, 0.16);
+  font-size: 0.88rem;
+  color: var(--muted-dark);
+  line-height: 1.45;
+}
+
+.hero-summary strong {
+  color: var(--ink-dark);
+  margin-right: 4px;
 }
 
 .btn-outline {
   display: inline-block;
-  padding: 9px 20px;
+  padding: 8px 18px;
   border-radius: 999px;
   border: 2px solid var(--accent-10);
   color: var(--accent-10);
   text-decoration: none;
   font-weight: 600;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
 }
 
 .btn-outline:hover,
@@ -217,7 +238,6 @@ body {
   font-weight: 600;
 }
 
-/* SECCIONES Y TARJETAS */
 .section-block {
   margin-bottom: 32px;
 }
@@ -227,6 +247,7 @@ body {
   align-items: center;
   gap: 12px;
   margin-bottom: 16px;
+  flex-wrap: wrap;
 }
 
 .section-header h2 {
@@ -234,12 +255,11 @@ body {
   font-size: 1.2rem;
 }
 
-.pill-btn {
+.pill-note {
   padding: 4px 12px;
   border-radius: 999px;
   border: 1px solid var(--border-dark);
-  color: var(--ink-light);
-  text-decoration: none;
+  color: var(--muted-light);
   font-size: 0.82rem;
 }
 
@@ -259,7 +279,7 @@ body {
 }
 
 .card-thumb {
-  height: 120px;
+  height: 112px;
   background: #1c1f26;
   color: #ffffff;
   font-weight: 700;
@@ -277,8 +297,15 @@ body {
   padding: 16px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 7px;
   flex: 1;
+}
+
+.card-meta {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--muted-dark);
+  text-transform: uppercase;
 }
 
 .card-body h3 {
@@ -300,7 +327,6 @@ body {
   font-size: 0.88rem;
 }
 
-/* CAJA DE AUSPICIOS */
 .sponsor-box {
   background: var(--surface-30);
   color: var(--ink-dark);
@@ -324,7 +350,6 @@ body {
   font-size: 0.92rem;
 }
 
-/* RESPONSIVE PARA CELULAR */
 @media (max-width: 780px) {
   .layout {
     grid-template-columns: 1fr;
