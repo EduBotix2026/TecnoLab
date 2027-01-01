@@ -29,22 +29,65 @@
       </div>
 
       <nav class="side-nav" id="categorias" aria-label="Categorías de la revista">
-        <a href="#inicio" class="side-link active">Inicio</a>
-        <a href="#radar-tecnologico" class="side-link">Radar Tecnológico</a>
-        <a href="#desafio-tecnolab" class="side-link">Desafio TecnoLab</a>
-        <a href="#tecnolab-recomienda" class="side-link">TecnoLab Recomienda</a>
+        <a href="#inicio" class="side-link active" data-seccion="inicio">Inicio</a>
+        <a href="#radar-tecnologico" class="side-link" data-seccion="radar-tecnologico">Radar Tecnológico</a>
+        <a href="#desafio-tecnolab" class="side-link" data-seccion="desafio-tecnolab">Desafio TecnoLab</a>
+        <a href="#tecnolab-recomienda" class="side-link" data-seccion="tecnolab-recomienda">TecnoLab Recomienda</a>
       </nav>
     </aside>
 
     <main class="content" id="inicio">
-      <section class="portada-inicio" aria-label="Portada de inicio">
+      <section class="portada-inicio" id="portada-inicio" aria-label="Portada de inicio">
         <img
           src="PortadaDeRevista/Portada%20Enero.jpeg"
           alt="Portada RoboTronixz Tecno-Lab · Inauguración Año Nuevo 2027"
           class="portada-img"
         />
       </section>
+      <section class="vista-categoria oculto" id="vista-categoria" aria-live="polite"></section>
     </main>
   </div>
+<!-- En <aside id="categorias"> -->
+<nav class="side-nav" id="categorias" aria-label="Categorías de la revista">
+  <a href="#inicio" class="side-link active" data-seccion="inicio">Inicio</a>
+  <a href="#radar-tecnologico" class="side-link" data-seccion="radar-tecnologico">Radar Tecnológico</a>
+  <a href="#desafio-tecnolab" class="side-link" data-seccion="desafio-tecnolab">Desafio TecnoLab</a>
+  <a href="#tecnolab-recomienda" class="side-link" data-seccion="tecnolab-recomienda">TecnoLab Recomienda</a>
+</nav>
+
+<!-- En <main class="content" id="inicio"> -->
+<section class="portada-inicio" id="portada-inicio" aria-label="Portada de inicio">
+  <img
+    src="PortadaDeRevista/Portada%20Enero.jpeg"
+    alt="Portada RoboTronixz Tecno-Lab · Inauguración Año Nuevo 2027"
+    class="portada-img"
+  />
+</section>
+<section class="vista-categoria oculto" id="vista-categoria" aria-live="polite"></section>
+<script>
+  const enlaces = document.querySelectorAll('#categorias .side-link');
+  const portada = document.getElementById('portada-inicio');
+  const vista = document.getElementById('vista-categoria');
+
+  enlaces.forEach((enlace) => {
+    enlace.addEventListener('click', (evento) => {
+      evento.preventDefault();
+      const seccion = enlace.dataset.seccion;
+
+      enlaces.forEach((item) => item.classList.remove('active'));
+      enlace.classList.add('active');
+
+      if (seccion === 'inicio') {
+        portada.classList.remove('oculto');
+        vista.innerHTML = '';
+        vista.classList.add('oculto');
+      } else {
+        portada.classList.add('oculto');
+        vista.innerHTML = '';
+        vista.classList.remove('oculto');
+      }
+    });
+  });
+</script>
 </body>
 </html>
