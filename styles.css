@@ -390,3 +390,7 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+.oculto {
+  display: none;
+}
