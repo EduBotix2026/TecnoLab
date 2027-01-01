@@ -137,6 +137,25 @@ body {
 .content {
   padding: 28px;
   max-width: 1160px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* PORTADA DE INICIO */
+.portada-inicio {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portada-img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
 }
 
 .hero-banner {
@@ -174,7 +193,6 @@ body {
   gap: 10px;
 }
 
-/* Primera línea de aviso dentro del bloque destacado */
 .hero-notice {
   margin: 0;
   padding: 6px 12px;
@@ -197,7 +215,6 @@ body {
   line-height: 1.45;
 }
 
-/* Resumen al pie del bloque blanco */
 .hero-summary {
   width: 100%;
   margin-top: 6px;
@@ -363,6 +380,10 @@ body {
   .side-nav {
     flex-direction: row;
     flex-wrap: wrap;
+  }
+
+  .content {
+    padding: 16px;
   }
 
   .hero-banner {
